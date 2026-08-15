@@ -1,0 +1,35 @@
+
+
+.container {
+    align-items: center;
+    width: 30%;
+    font-size: 25px;
+    margin: 10px auto;
+    text-align: center;
+    border-radius: 25px;
+}
+
+#change-color-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 15px;
+    background-color: #007BFF;
+    color: white;
+    margin-left: 470px;
+    margin-top: 50px;
+}
+
+#color-box {
+    align-items: center;
+    width: 30%;
+    height: 300px;
+    font-size: 25px;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 25px;
+    border: black;
+    border: 1Opx;
+    background-color: grey;
+}
